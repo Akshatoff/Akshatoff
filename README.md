@@ -45,36 +45,35 @@
 ### ⏱️ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-325%20hrs%204%20mins-blue?style=flat)
 
-**🐱 My GitHub Data** 
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2034%20mins-blue?style=flat)
 
-> 📦 1.9 MB Used in GitHub's Storage 
- > 
-> 🏆 257 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 83 Public Repositories 
- > 
-> 🔑 7 Private Repositories 
- > 
-**I Mostly Code in TypeScript** 
+📊 **This Week I Spent My Time On** 
 
 ```text
-TypeScript               25 repos            ███████░░░░░░░░░░░░░░░░░░   26.32 % 
-HTML                     24 repos            ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-JavaScript               17 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-Python                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Lua                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+💬 Programming Languages: 
+Makefile                 34 mins             ███████░░░░░░░░░░░░░░░░░░   28.58 % 
+C                        32 mins             ███████░░░░░░░░░░░░░░░░░░   27.54 % 
+Linker Script            19 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
+Lua                      14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
+TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+
+🔥 Editors: 
+Lite-Xl                  1 hr 59 mins        █████████████████████████   100.00 % 
+
+🐱‍💻 Projects: 
+myos                     1 hr 33 mins        ████████████████████░░░░░   78.52 % 
+Unknown Project          22 mins             █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
+wakatime                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
 ```
 
 
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/Akshatoff/Akshatoff/main/assets/bar_graph.png)
-
-
- Last Updated on 26/12/2026 08:27:52 UTC
+ Last Updated on 26/12/2026 08:32:31 UTC
 <!--END_SECTION:waka-->
