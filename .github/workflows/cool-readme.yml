@@ -15,10 +15,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: pedrocatalao/github-cool-readme@2cee9b44ad04125b0cd834ff574135f4e9914ac5
+      - uses: actions/setup-node@v5
         with:
-          token: ${{ secrets.CARDS_TOKEN }}
-          output: ${{ runner.temp }}/cards
+          node-version: 24
+      - name: Generate cards with stack trace
+        env:
+          GITHUB_TOKEN: ${{ secrets.CARDS_TOKEN }}
+        run: |
+          git clone --quiet --depth 1 https://github.com/pedrocatalao/github-cool-readme.git "$RUNNER_TEMP/github-cool-readme"
+          npm ci --omit=dev --no-audit --no-fund --prefix "$RUNNER_TEMP/github-cool-readme"
+          cd "$RUNNER_TEMP/github-cool-readme"
+          sed -i 's/log(`error: ${err instanceof Error ? err.message : String(err)}`);/console.error(err instanceof Error ? err.stack : err);/' src/cli.ts
+          node src/cli.ts --config "$GITHUB_WORKSPACE/cool-readme.yml" --out "$RUNNER_TEMP/cards"
       # The cards live on their own branch, as a single commit replaced on each change, so they
       # don't add to the history of your main branch.
       - name: Publish the cards on the cards branch
