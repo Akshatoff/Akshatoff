@@ -15,6 +15,12 @@ cards:
     headline: "Yoo, I'm *Akshat*, a web developer, competitive programmer, and a alchemist of C/C++"
     lines: ["Based in Delhi", "Flexs with Flexbox", "Buliding Models which are as delusional as me", "Writing C as the Mahabharat"]
     facts: {"Focus": "Frontend Development", "Open to": "Collaboratoins", "Stack": "Everything in Between Next.js and Assembly"}
+  contributions:
+    title: Notable contributions
+    count: 6
+    open: true
+    pin: []
+    hide: []
   summary:
     title: null
     ring: percent
