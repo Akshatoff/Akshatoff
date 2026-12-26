@@ -27,10 +27,18 @@ cards:
   languages:
     title: Most used languages
     count: 6
+    hide: []
+    repos: {}
+    other: true
   weekly:
     title: Weekly rhythm
   streaks:
     title: Streaks
+  downloads:
+    title: Most downloaded
+    count: 6
+    hide: []
   repos:
     title: Top repos
     count: 6
+    hide: []
