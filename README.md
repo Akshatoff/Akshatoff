@@ -1,28 +1,27 @@
-<h1 align="center" class="heading">Yoo I'm Akshat</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/about-light.svg" width="400" alt="About me">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
 
-###
-- 👀 I’m interested in Web Development and Programming and making an OS kernel
-- 🌱 I’m currently learning DSA
-- 📫 How to reach me - akshathat2009@gmail.com
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
 
-<h2 align="left">Stats to Flex</h2>
-
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
- <img src="https://streak-stats.demolab.com?user=Akshatoff&theme=radical&hide_border=true&border_radius=5&mode=weeklye&hide_border=true" height=200 alt="GitHub Streak" />
-</a>
- 
-<div class="spacer"></div>
-<a href="https://github.com/anuraghazra/convoychat">
-<img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshatoff&layout=compact&theme=radical&card_width=320&hide_border=true" />
-</a>
- <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=Akshatoff&show_icons=true&theme=radical&rank_icon=github&hide_border=true" />
-</a>
-
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="top" src="https://github-readme-stats.vercel.app/api/wakatime?username=Akshatoff&hide_border=true" />
-</a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/Akshatoff/Akshatoff/cards/repos-light.svg" width="400" alt="Top repos">
+</picture>
 
