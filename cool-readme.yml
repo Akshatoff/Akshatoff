@@ -1,0 +1,29 @@
+show: [about, summary, languages, weekly, streaks, repos]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: classic
+  color: github
+  animations: true
+
+cards:
+  about:
+    title: About
+    headline: "Yoo, I'm *Akshat*, a web developer, competitive programmer, and a alchemist of C/C++"     
+    lines: ["Based in Delhi", "Flexs with Flexbox", "Buliding Models which are as delusional as me", "Writing C as the Mahabharat"]       
+    facts: {"Focus": "Frontend Development", "Open to": "Collaboratoins", "Stack": "Everything in Between Next.js and Assembly"}      
+    title: null
+    ring: percent
+  languages:
+    title: Most used languages
+    count: 6
+  weekly:
+    title: Weekly rhythm
+  streaks:
+    title: Streaks
+  repos:
+    title: Top repos
+    count: 6
