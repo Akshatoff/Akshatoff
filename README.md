@@ -45,7 +45,7 @@
 ### ⏱️ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-325%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-327%20hrs%205%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2034%20mins-blue?style=flat)
 
@@ -53,19 +53,20 @@
 
 ```text
 💬 Programming Languages: 
-Makefile                 34 mins             ███████░░░░░░░░░░░░░░░░░░   28.58 % 
-C                        32 mins             ███████░░░░░░░░░░░░░░░░░░   27.54 % 
-Linker Script            19 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
-Lua                      14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+C                        2 hrs 4 mins        █████████████░░░░░░░░░░░░   51.66 % 
+Makefile                 44 mins             █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
+Linker Script            19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
+JSON                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Lua                      14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
 
 🔥 Editors: 
-Lite-Xl                  1 hr 59 mins        █████████████████████████   100.00 % 
+Lite-Xl                  4 hrs               █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-myos                     1 hr 33 mins        ████████████████████░░░░░   78.52 % 
-Unknown Project          22 mins             █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
-wakatime                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
+myos                     3 hrs 15 mins       ████████████████████░░░░░   81.31 % 
+Unknown Project          22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+lite-xl-plugins          19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+wakatime                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -75,5 +76,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 26/12/2026 22:12:51 UTC
+ Last Updated on 27/12/2026 22:32:55 UTC
 <!--END_SECTION:waka-->
