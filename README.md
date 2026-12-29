@@ -45,7 +45,7 @@
 ### ⏱️ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-327%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%208%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2034%20mins-blue?style=flat)
 
@@ -53,20 +53,20 @@
 
 ```text
 💬 Programming Languages: 
-C                        2 hrs 4 mins        █████████████░░░░░░░░░░░░   51.66 % 
-Makefile                 44 mins             █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
-Linker Script            19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
-JSON                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-Lua                      14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+C                        3 hrs 49 mins       ████████████████░░░░░░░░░   63.17 % 
+Makefile                 56 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
+Linker Script            19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+JSON                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+Lua                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
 
 🔥 Editors: 
-Lite-Xl                  4 hrs               █████████████████████████   100.00 % 
+Lite-Xl                  6 hrs 3 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-myos                     3 hrs 15 mins       ████████████████████░░░░░   81.31 % 
-Unknown Project          22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-lite-xl-plugins          19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-wakatime                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+myos                     5 hrs 18 mins       ██████████████████████░░░   87.62 % 
+Unknown Project          22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+lite-xl-plugins          19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+wakatime                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -76,5 +76,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 27/12/2026 22:32:55 UTC
+ Last Updated on 29/12/2026 02:01:43 UTC
 <!--END_SECTION:waka-->
