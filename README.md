@@ -53,20 +53,18 @@
 
 ```text
 💬 Programming Languages: 
-C                        6 hrs 13 mins       ██████████████████░░░░░░░   73.61 % 
-Makefile                 56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
-Linker Script            19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-JSON                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-Lua                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+C                        6 hrs 13 mins       ███████████████████░░░░░░   77.53 % 
+Makefile                 56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+Linker Script            19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+JSON                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
 
 🔥 Editors: 
-Lite-Xl                  8 hrs 27 mins       █████████████████████████   100.00 % 
+Lite-Xl                  8 hrs 2 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-myos                     7 hrs 42 mins       ███████████████████████░░   91.13 % 
-Unknown Project          22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
-lite-xl-plugins          19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-wakatime                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+myos                     7 hrs 42 mins       ████████████████████████░   95.99 % 
+lite-xl-plugins          19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -76,5 +74,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 31/12/2026 23:47:48 UTC
+ Last Updated on 01/01/2027 23:55:38 UTC
 <!--END_SECTION:waka-->
